@@ -42,6 +42,7 @@ For auto-reload during development, replace the last command's arguments with
 | `POST /api/ai/plan` | Plan which specialists should answer a question |
 | `POST /api/ai/execute` | Plan a question, run its specialists and consolidate the evidence |
 | `POST /api/ai/chat` | Answer a question in natural language, with its evidence |
+| `POST /api/ai/integrity/triage` | Training only: suggest a review priority for one person's suspicious-activity flags (sent by the backend) |
 | `GET /api/ai/llm/status` | LLM configuration readiness; makes no inference call |
 | `/docs` | Swagger UI |
 

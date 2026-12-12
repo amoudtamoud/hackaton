@@ -5,7 +5,7 @@ from contextlib import asynccontextmanager
 import uvicorn
 from fastapi import FastAPI
 
-from app.api.routes import agents, chat, execute, health, llm, plan
+from app.api.routes import agents, chat, execute, health, integrity, llm, plan
 from app.core.config import get_settings
 from app.core.exceptions import register_exception_handlers
 from app.core.logging_config import configure_logging
@@ -47,6 +47,7 @@ def create_app() -> FastAPI:
     app.include_router(plan.router, prefix=API_PREFIX)
     app.include_router(execute.router, prefix=API_PREFIX)
     app.include_router(chat.router, prefix=API_PREFIX)
+    app.include_router(integrity.router, prefix=API_PREFIX)
     return app
 
 

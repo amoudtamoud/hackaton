@@ -9,6 +9,7 @@ import { AdminComponent } from './pages/admin.component';
 import { AuditComponent } from './pages/audit.component';
 import { ApprovalsComponent } from './pages/approvals.component';
 import { FinanceDashboardComponent } from './pages/finance-dashboard.component';
+import { IntegrityComponent } from './pages/integrity.component';
 
 export const routes: Routes = [
   { path: '',          component: LoginComponent },
@@ -21,5 +22,6 @@ export const routes: Routes = [
   { path: 'catalogue', component: CatalogueComponent },
   { path: 'admin',     component: AdminComponent },
   { path: 'audit',     component: AuditComponent },
+  { path: 'integrity', component: IntegrityComponent },
   { path: '**',        redirectTo: '' }
 ];

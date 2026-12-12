@@ -6,6 +6,7 @@ import { filter } from 'rxjs';
 import { ApiService } from './api.service';
 import { AppNotification } from './api.models';
 import { TrainingRequestService } from './training-request.service';
+import { IntegrityCounterService } from './integrity-counter.service';
 
 @Component({
   selector: 'klx-app',
@@ -40,6 +41,12 @@ import { TrainingRequestService } from './training-request.service';
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
             Approvals
             <span *ngIf="requests.waiting()" class="badge" style="margin-left:auto;padding:1px 7px" title="Waiting for your decision">{{ requests.waiting() }}</span>
+          </a>
+          <a *ngIf="r === 'Training'" routerLink="/integrity" routerLinkActive="active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+            Activity Review
+            <span *ngIf="integrity.pending()" class="badge danger" style="margin-left:auto;padding:1px 7px"
+                  title="Cases waiting for review" [attr.aria-label]="integrity.pending() + ' cases waiting for review'">{{ integrity.pending() }}</span>
           </a>
           <a *ngIf="r === 'Finance'" routerLink="/finance" routerLinkActive="active">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 15h4"/></svg>
@@ -125,14 +132,15 @@ export class AppComponent {
   showNotifications = signal(false);
   unread = computed(() => this.notifications().filter(n => !n.read_at).length);
 
-  constructor(private router: Router, private api: ApiService, readonly requests: TrainingRequestService) {
+  constructor(private router: Router, private api: ApiService, readonly requests: TrainingRequestService,
+              readonly integrity: IntegrityCounterService) {
     this.router.events.pipe(filter(e => e instanceof NavigationEnd)).subscribe((e: any) => {
       const url: string = e.urlAfterRedirects || e.url || '';
       const map: Record<string,string> = {
         '/mine': 'My Learning', '/team': 'Team', '/company': 'Company',
         '/approvals': 'Approvals', '/finance': 'Finance Dashboard',
         '/kpis': 'Executive KPIs', '/catalogue': 'Catalogue',
-        '/admin': 'Admin Console', '/audit': 'Audit Log'
+        '/admin': 'Admin Console', '/audit': 'Audit Log', '/integrity': 'Activity Review'
       };
       this.pageTitle.set(map[url] ?? 'KLX Hub');
       if (!this.role()) return;
@@ -140,6 +148,7 @@ export class AppComponent {
       // The Approvals page loads its own list; elsewhere this keeps the menu counter up to date.
       const approver = this.role() === 'Manager' || this.role() === 'Training';
       if (approver && url !== '/approvals') this.requests.loadApprovals().subscribe({ error: () => {} });
+      if (this.role() === 'Training') this.integrity.refresh();
     });
   }
 

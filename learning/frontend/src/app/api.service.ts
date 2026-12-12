@@ -2,7 +2,8 @@ import { Injectable } from '@angular/core';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { Observable, map, tap, timeout } from 'rxjs';
 import {
-  AgentSummary, AppNotification, AuditEvent, ChatAnswer, Course, DataQualityOverview, KpiResponse,
+  AgentSummary, AppNotification, AuditEvent, ChatAnswer, Course, DataQualityOverview, FinanceSummary, FlagStatus,
+  IntegrityCase, IntegrityOverview, IntegrityScanResult, IntegrityThresholds, KpiResponse,
   LearningContext, ObligationItem, Role, SessionInfo, TeamResponse,
 } from './api.models';
 
@@ -118,6 +119,47 @@ export class ApiService {
   ifcamSync(): Observable<{ counts: Record<string, number>; exceptions: number }> {
     return this.http.post<{ counts: Record<string, number>; exceptions: number }>(`${API}/ifcam/sync`, {})
       .pipe(timeout(300_000));
+  }
+
+  // --- Finance --------------------------------------------------------------------------------
+
+  financeSummary(): Observable<FinanceSummary> {
+    return this.http.get<FinanceSummary>(`${API}/finance/summary`).pipe(timeout(READ_TIMEOUT_MS));
+  }
+
+  /** Audited; Finance only. */
+  setFinanceBudget(amount: number): Observable<FinanceSummary> {
+    return this.http.put<FinanceSummary>(`${API}/finance/budget`, { amount }).pipe(timeout(READ_TIMEOUT_MS));
+  }
+
+  // --- Activity review (Training only) ----------------------------------------------------------
+
+  integrityOverview(): Observable<IntegrityOverview> {
+    return this.http.get<IntegrityOverview>(`${API}/integrity/overview`).pipe(timeout(READ_TIMEOUT_MS));
+  }
+
+  integrityCase(employeeId: string): Observable<IntegrityCase> {
+    return this.http.get<IntegrityCase>(`${API}/integrity/cases/${encodeURIComponent(employeeId)}`)
+      .pipe(timeout(READ_TIMEOUT_MS));
+  }
+
+  integrityScan(): Observable<IntegrityScanResult> {
+    return this.http.post<IntegrityScanResult>(`${API}/integrity/scan`, {}).pipe(timeout(300_000));
+  }
+
+  /** The AI suggests a review priority; it may take up to the assistant's time limit. */
+  integrityTriage(employeeId: string): Observable<IntegrityCase> {
+    return this.http.post<IntegrityCase>(`${API}/integrity/cases/${encodeURIComponent(employeeId)}/triage`, {})
+      .pipe(timeout(AI_TIMEOUT_MS));
+  }
+
+  integrityDecide(employeeId: string, body: { flagIds: number[]; status: FlagStatus; comment: string }): Observable<IntegrityCase> {
+    return this.http.post<IntegrityCase>(`${API}/integrity/cases/${encodeURIComponent(employeeId)}/decision`, body)
+      .pipe(timeout(READ_TIMEOUT_MS));
+  }
+
+  integrityThresholds(t: IntegrityThresholds): Observable<IntegrityThresholds> {
+    return this.http.put<IntegrityThresholds>(`${API}/integrity/thresholds`, t).pipe(timeout(READ_TIMEOUT_MS));
   }
 
   // --- AI -------------------------------------------------------------------------------------

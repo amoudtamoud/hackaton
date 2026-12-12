@@ -41,6 +41,12 @@ Running everything on Windows (PostgreSQL, Spring Boot, Python AI service, Angul
 - `AI_ENGINE=fallback` keeps the deterministic engine only.
 - `AI_PROVIDER`, `AI_MODEL` and `AI_API_KEY` in `application.yml` are not read by any code: the model is configured in the AI service.
 
+## Activity review (suspicious activity)
+Training role only, menu **Admin → Activity Review** (`/api/integrity/**`).
+- **Java detects** with fixed, audited thresholds (`integrity.*` parameters): many completions in one day (≥ 5), completed with < 25% of the expected hours, completed with 0 h recorded, and more than 8 h of course time completed in one day. Sources have dates only, and LinkedIn reports no hours, so time-based rules skip those rows; the scan reports this coverage.
+- **The AI triages**: for one person it suggests a priority (low/medium/high), innocent explanations and questions. It never sees the name, and every number it writes must appear in the evidence (`AnswerVerifier`), or the rule-based text is shown instead, without a priority.
+- **A person decides**: To review → In review → Confirmed / Dismissed (a reason is required), or reopened. Nobody can decide their own case. Decisions are audited and never change compliance, KPIs or IFCAM files.
+
 ## Where things live
 ```
 backend/                       Spring Boot 3.3 + Java 21 + Flyway + JJWT + POI + Commons CSV

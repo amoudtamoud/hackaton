@@ -136,9 +136,69 @@ export interface TrainingRequest {
 export interface DecidedRequest {
   requestId: string; employeeName: string; trainingName: string; outcome: 'Accepted' | 'Rejected';
   status: RequestStatus; decidedBy: string | null; decidedByRole: string; decidedAt: string;
+  costEur: number | null;
 }
 
 /** /api/notifications: in-app only. */
 export interface AppNotification {
   id: number; kind: string; title: string; body: string | null; created_at: string; read_at: string | null;
+}
+
+/** /api/integrity: suspicious activity review (Training only). */
+export type IntegrityRule = 'BURST' | 'TOO_FAST' | 'NO_ACTIVITY' | 'DAY_OVERLOAD';
+export type FlagStatus = 'OPEN' | 'IN_REVIEW' | 'CONFIRMED' | 'DISMISSED';
+export type RiskLevel = 'LOW' | 'MEDIUM' | 'HIGH';
+
+export interface IntegrityThresholds { burstMinCompletions: number; tooFastRatio: number; dayOverloadHours: number; }
+export interface IntegrityPerson {
+  id: number; employeeId: string; name: string; businessUnit: string | null; jobTitle: string | null; active: boolean;
+}
+export interface IntegrityActivity {
+  activityKey: string; source: string; courseId: string; title: string; startedOn: string | null;
+  completedOn: string; observedHours: number | null; durationHours: number | null;
+}
+export interface IntegrityFlag {
+  id: number; rule: IntegrityRule; date: string | null; summary: string;
+  evidence: Record<string, any> & { activities?: IntegrityActivity[] };
+  status: FlagStatus; stillDetected: boolean; decidedBy: string | null; decidedAt: string | null;
+  decisionComment: string | null;
+}
+export interface IntegrityTriage {
+  engine: 'AI' | 'FALLBACK'; fallbackReason: string | null; riskLevel: RiskLevel | null; summary: string;
+  benignExplanations: string[]; reviewerQuestions: string[]; model: string | null;
+  createdBy: string; createdAt: string; outdated: boolean;
+}
+export interface IntegrityCaseSummary {
+  person: IntegrityPerson; status: FlagStatus; flags: number; undecided: number; rules: IntegrityRule[];
+  latestDate: string | null; riskLevel: RiskLevel | null; triageEngine: 'AI' | 'FALLBACK' | null; triageOutdated: boolean;
+}
+export interface IntegrityCase {
+  person: IntegrityPerson; status: FlagStatus; flags: IntegrityFlag[]; triage: IntegrityTriage | null;
+  /** The reviewer's own activity: readable, but another Training user must decide. */
+  ownCase: boolean;
+}
+export interface IntegrityCoverage {
+  completions: number; checkedForHours: number; missingHours: number; checkedForDuration: number; missingDuration: number;
+}
+export interface IntegrityScanResult {
+  scannedAt: string; detected: number; added: number; stillDetected: number; noLongerDetected: number;
+  byRule: Record<IntegrityRule, number>; coverage: IntegrityCoverage; thresholds: IntegrityThresholds;
+}
+export interface IntegrityOverview {
+  thresholds: IntegrityThresholds;
+  lastScan: { scannedAt: string; scannedBy: string; result: IntegrityScanResult } | null;
+  cases: IntegrityCaseSummary[];
+}
+
+/** /api/finance/summary: training spend of the reference year, computed by Java. */
+export interface FinanceAmount { amount: number; requests: number; }
+export interface FinanceSplit { name: string; committed: FinanceAmount; pending: FinanceAmount; rejected: FinanceAmount; }
+export interface FinanceSummary {
+  year: number; currency: string; referenceDate: string;
+  budget: { amount: number; updatedBy: string; updatedAt: string } | null;
+  committed: FinanceAmount; pendingManager: FinanceAmount; pendingTraining: FinanceAmount; pending: FinanceAmount;
+  rejected: FinanceAmount; total: FinanceAmount; freeRequests: number; excludedRequests: number;
+  remaining: number | null; projected: number; projectedRemaining: number | null;
+  usedPercent: number | null; projectedPercent: number | null;
+  byBusinessUnit: FinanceSplit[]; byCategory: FinanceSplit[];
 }
