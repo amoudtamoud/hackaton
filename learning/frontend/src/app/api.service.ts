@@ -25,9 +25,9 @@ export class ApiService {
   login(email: string, role: Role): Observable<SessionInfo> {
     return this.http.post<SessionInfo>(`${API}/session`, { email, role }).pipe(
       tap(s => {
-        localStorage.setItem('klx.token', s.token);
-        localStorage.setItem('klx.role', s.role);
-        localStorage.setItem('klx.email', s.email);
+        localStorage.setItem('learnova.token', s.token);
+        localStorage.setItem('learnova.role', s.role);
+        localStorage.setItem('learnova.email', s.email);
       }));
   }
 
@@ -36,9 +36,9 @@ export class ApiService {
   }
 
   static logout(): void {
-    localStorage.removeItem('klx.token');
-    localStorage.removeItem('klx.role');
-    localStorage.removeItem('klx.email');
+    localStorage.removeItem('learnova.token');
+    localStorage.removeItem('learnova.role');
+    localStorage.removeItem('learnova.email');
     window.location.assign('/');
   }
 

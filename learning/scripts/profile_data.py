@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-KLX data profiler — stdlib only. Profiles all 20 input files for DATA_PROFILE.md.
+Learnova data profiler — stdlib only. Profiles all 20 input files for DATA_PROFILE.md.
 """
 import csv, io, os, re, sys, zipfile, json
 import xml.etree.ElementTree as ET

@@ -1,33 +1,33 @@
 services:
   db:
     image: pgvector/pgvector:pg16
-    container_name: klx-db
+    container_name: learnova-db
     environment:
-      POSTGRES_DB: klx_main
-      POSTGRES_USER: klx
-      POSTGRES_PASSWORD: klx
+      POSTGRES_DB: learnova_main
+      POSTGRES_USER: learnova
+      POSTGRES_PASSWORD: learnova
     ports: ["5432:5432"]
     volumes:
-      - klx-db:/var/lib/postgresql/data
+      - learnova-db:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U klx -d klx_main"]
+      test: ["CMD-SHELL", "pg_isready -U learnova -d learnova_main"]
       interval: 3s
       timeout: 3s
       retries: 20
 
   backend:
     image: eclipse-temurin:21-jdk
-    container_name: klx-backend
+    container_name: learnova-backend
     working_dir: /app
     volumes:
       - ./backend:/app
       - ./data:/data
     environment:
-      DB_URL: jdbc:postgresql://db:5432/klx_main
-      DB_USER: klx
-      DB_PASSWORD: klx
-      KLX_INPUT: /data/input
-      KLX_OUTPUT: /data/output
+      DB_URL: jdbc:postgresql://db:5432/learnova_main
+      DB_USER: learnova
+      DB_PASSWORD: learnova
+      LEARNOVA_INPUT: /data/input
+      LEARNOVA_OUTPUT: /data/output
       AI_PROVIDER: ${AI_PROVIDER:-none}
       AI_API_KEY:  ${AI_API_KEY:-}
       # AI assistant: the Python AI service, run on the host (see docs/FULL_STACK_STARTUP.md).
@@ -45,7 +45,7 @@ services:
 
   frontend:
     image: node:20-alpine
-    container_name: klx-frontend
+    container_name: learnova-frontend
     working_dir: /app
     volumes: ["./frontend:/app"]
     environment:
@@ -55,4 +55,4 @@ services:
     ports: ["4200:4200"]
 
 volumes:
-  klx-db: {}
+  learnova-db: {}

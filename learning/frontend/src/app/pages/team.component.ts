@@ -19,7 +19,7 @@ import { AiInsightComponent } from '../ai-insight.component';
         <input placeholder="Search by name, code or BU…" [(ngModel)]="q" style="width:280px"/>
       </div>
     </div>
-    <div style="margin-bottom:16px"><klx-ai-insight [ask]="explain"></klx-ai-insight></div>
+    <div style="margin-bottom:16px"><learnova-ai-insight [ask]="explain"></learnova-ai-insight></div>
 
     <div *ngIf="notice()" class="notice" [class.ok]="notice()!.ok" [class.err]="!notice()!.ok">{{ notice()!.text }}</div>
     <div *ngIf="loading()" class="card text-sm muted">Loading your team…</div>

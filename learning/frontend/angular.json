@@ -3,17 +3,17 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "klx-hub-frontend": {
+    "learnova-hub-frontend": {
       "projectType": "application",
       "schematics": {},
       "root": "",
       "sourceRoot": "src",
-      "prefix": "klx",
+      "prefix": "learnova",
       "architect": {
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/klx-hub-frontend",
+            "outputPath": "dist/learnova-hub-frontend",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": ["zone.js"],
@@ -24,7 +24,7 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "buildTarget": "klx-hub-frontend:build",
+            "buildTarget": "learnova-hub-frontend:build",
             "proxyConfig": "proxy.conf.js"
           }
         }

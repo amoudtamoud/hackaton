@@ -74,7 +74,7 @@ import { TrainingRequestService, statusClass } from '../training-request.service
   `
 })
 export class ApprovalsComponent implements OnInit {
-  readonly isManager = localStorage.getItem('klx.role') === 'Manager';
+  readonly isManager = localStorage.getItem('learnova.role') === 'Manager';
   readonly statusClass = statusClass;
   loading = signal(true);
   error = signal('');

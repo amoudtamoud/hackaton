@@ -1,4 +1,4 @@
--- KLX Hub schema — all tables per CLAUDE.md §6
+-- Learnova Hub schema — all tables per CLAUDE.md §6
 CREATE EXTENSION IF NOT EXISTS vector;
 
 CREATE TABLE import_run (
@@ -36,9 +36,9 @@ CREATE INDEX ix_diag_code ON diagnostic(code);
 
 CREATE TABLE person (
   id                   BIGSERIAL PRIMARY KEY,
-  klx_code             TEXT UNIQUE NOT NULL,  -- K… or X…
+  learnova_code             TEXT UNIQUE NOT NULL,  -- K… or X…
   full_name            TEXT NOT NULL,
-  email_klx            TEXT UNIQUE NOT NULL,
+  email_learnova            TEXT UNIQUE NOT NULL,
   email                TEXT,
   client_email         TEXT,
   employee_type        TEXT,                  -- Internal / External

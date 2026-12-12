@@ -43,7 +43,7 @@ const ACTION_ROUTES: Record<string, Record<string, string>> = {
 };
 
 @Component({
-  selector: 'klx-ai-panel',
+  selector: 'learnova-ai-panel',
   standalone: true,
   imports: [CommonModule, FormsModule],
   template: `
@@ -212,7 +212,7 @@ const ACTION_ROUTES: Record<string, Record<string, string>> = {
   `]
 })
 export class AiPanelComponent {
-  role = localStorage.getItem('klx.role') ?? 'Employee';
+  role = localStorage.getItem('learnova.role') ?? 'Employee';
   prompts = PROMPTS[this.role] ?? [];
   open = signal(false);
   q = '';

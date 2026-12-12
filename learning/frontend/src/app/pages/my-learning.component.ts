@@ -127,7 +127,7 @@ import { TrainingRequestService, statusClass } from '../training-request.service
       <div class="card">
         <h3>Recommended for you</h3>
         <div class="text-sm muted" style="margin-bottom:8px">Recommendations are ranked by the Learning agent from the catalogue, your history and your access.</div>
-        <klx-ai-insight [ask]="recommend"></klx-ai-insight>
+        <learnova-ai-insight [ask]="recommend"></learnova-ai-insight>
       </div>
     </ng-container>
 
@@ -143,7 +143,7 @@ export class MyLearningComponent implements OnInit {
   loaded = computed(() => !this.loading() && !this.error());
 
   // Training requests (Employee role, as Spring Boot enforces).
-  readonly canRequest = localStorage.getItem('klx.role') === 'Employee';
+  readonly canRequest = localStorage.getItem('learnova.role') === 'Employee';
   readonly statusClass = statusClass;
   requests = signal<TrainingRequest[]>([]);
   requestsError = signal('');

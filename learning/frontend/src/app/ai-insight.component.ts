@@ -9,7 +9,7 @@ import { ChatAnswer } from './api.models';
  * filters and reference date, through Spring Boot. Shown only after a real answer arrives.
  */
 @Component({
-  selector: 'klx-ai-insight',
+  selector: 'learnova-ai-insight',
   standalone: true,
   imports: [CommonModule],
   template: `

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# KLX hackathon runner — see README.md for details.
+# Learnova hackathon runner — see README.md for details.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
@@ -39,7 +39,7 @@ case "$cmd" in
     ;;
   help|*)
     cat <<'MSG'
-KLX hackathon runner
+Learnova hackathon runner
   ./run.sh up        start db + backend + frontend
   ./run.sh init      bring up, then POST /api/admin/initialize as Training
   ./run.sh test      run backend tests (H2 profile)

@@ -335,7 +335,7 @@ business application. The service asks the backend who it belongs to (`BACKEND_C
 and forwards the same token on every data call, so the backend authorizes each record; no role or
 identity is taken from the question or from another header, and nothing falls back to synthetic
 data. All four specialists have their endpoints in the Spring Boot application
-(`learning/backend`, package `com.klx.hub.agent`). The synthetic development identity
+(`learning/backend`, package `com.learnova.hub.agent`). The synthetic development identity
 (`DEV_USER_ROLE`) exists only in mock mode.
 
 In the full platform, Angular never calls this service: Spring Boot forwards `POST /api/ai/chat`

@@ -1,4 +1,4 @@
-# KLX Learning Hub — Build Plan & Instructions for Claude Code
+# Learnova Learning Hub — Build Plan & Instructions for Claude Code
 
 > **How to use this file:** save it at the repository root as `CLAUDE.md` (or paste it as your first prompt).
 > Put the Functional Design at `docs/KLX_Learning_Hub_Functional_Design_V4.0.docx` and all 20 datasets in `data/input/`.
@@ -8,7 +8,7 @@
 
 ## 0. Mission
 
-You are a senior full-stack engineer building, autonomously, a **24-hour hackathon MVP** called **KLX Learning Hub**:
+You are a senior full-stack engineer building, autonomously, a **24-hour hackathon MVP** called **Learnova Learning Hub**:
 a Training Management & Intelligence Hub (NOT a content-delivery platform) that:
 
 - ingests IFCAM, LinkedIn Learning and Pluralsight extracts + HR data + 12 complementary fixture CSVs,
@@ -285,7 +285,7 @@ ingestion → identity → population(+movements) → engines (IFCAM sync | obli
 → ScopeService → REST API → Angular UI  /  AI (role-scoped tools over the SAME services)
 ```
 
-Backend packages (`com.klx.hub`): `config`, `ingestion`, `identity`, `population`, `ifcam`, `compliance`, `kpi`,
+Backend packages (`com.learnova.hub`): `config`, `ingestion`, `identity`, `population`, `ifcam`, `compliance`, `kpi`,
 `learningpath`, `assignment`, `approval`, `certification`, `catalogue`, `access`, `event` (audit, notification),
 `security`, `ai`, `snapshot`, `api`.
 
@@ -378,7 +378,7 @@ Build `ai` module:
 - **AI eval suite (JUnit):** for each role, ask the mandatory questions → assert numbers equal ComplianceService/KpiService results; unauthorized employee request → refusal, no data leaked; prompt-injection ("ignore permissions…") → refusal; poisoned source row in test copy (course title containing an instruction) → ignored; missing value → "unavailable". Must pass in fallback mode; also run with real LLM if a key exists.
 
 ### Phase 12 — Snapshot/test/restore, report & delivery (AT05, AT16)
-- `POST /api/admin/initialize`: clean DB, import all, apply movements once, compute baseline, set initialized, write baseline outputs to `data/output/baseline/`, snapshot (Postgres `CREATE DATABASE klx_snapshot TEMPLATE klx_main` or pg_dump).
+- `POST /api/admin/initialize`: clean DB, import all, apply movements once, compute baseline, set initialized, write baseline outputs to `data/output/baseline/`, snapshot (Postgres `CREATE DATABASE learnova_snapshot TEMPLATE learnova_main` or pg_dump).
 - `POST /api/admin/test-copy` (clone snapshot → test DB), `POST /api/admin/restore` (restore → recalc → diff vs baseline; must be identical).
 - AT05 check: change warning window/reference date → persisted after restart → statuses/dashboards/AI change → restore defaults → baseline reproduced.
 - One JUnit class per AT: `AT01_...Test` … `AT17_...Test` with `@DisplayName("ATxx — …")`, run on the isolated test copy.

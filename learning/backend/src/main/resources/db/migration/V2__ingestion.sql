@@ -81,7 +81,7 @@ CREATE TABLE IF NOT EXISTS person_history (
   employee_type     TEXT,
   internal_code     TEXT,
   external_code     TEXT,
-  email_klx         TEXT,
+  email_learnova         TEXT,
   business_unit     TEXT,
   entry_date        DATE,
   internalization_date DATE,

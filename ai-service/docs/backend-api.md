@@ -6,7 +6,7 @@ Read-only endpoints the AI service calls when `MOCK_BACKEND=false`. The paths ar
 ## Implementation status
 
 All 33 endpoints exist in the Spring Boot application (`learning/backend`, package
-`com.klx.hub.agent`), together with `GET /api/agent/context`, which returns the identity of a
+`com.learnova.hub.agent`), together with `GET /api/agent/context`, which returns the identity of a
 session. They are tested by `AgentApiIntegrationTest` on the real datasets and by
 `scripts/test_e2e.py` through the whole platform.
 

@@ -1,10 +1,10 @@
 spring:
   application:
-    name: klx-hub
+    name: learnova-hub
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/klx_main}
-    username: ${DB_USER:klx}
-    password: ${DB_PASSWORD:klx}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/learnova_main}
+    username: ${DB_USER:learnova}
+    password: ${DB_PASSWORD:learnova}
   jpa:
     hibernate:
       ddl-auto: validate
@@ -19,10 +19,10 @@ spring:
 server:
   port: 8080
 
-klx:
+learnova:
   data:
-    input-dir: ${KLX_INPUT:${user.dir}/../data/input}
-    output-dir: ${KLX_OUTPUT:${user.dir}/../data/output}
+    input-dir: ${LEARNOVA_INPUT:${user.dir}/../data/input}
+    output-dir: ${LEARNOVA_OUTPUT:${user.dir}/../data/output}
   ai:
     provider: ${AI_PROVIDER:none}
     model: ${AI_MODEL:claude-opus-5-5}
@@ -34,7 +34,7 @@ klx:
     # Two model calls of at most 30 s each, plus the specialists' calls to this backend.
     timeout-seconds: ${AI_TIMEOUT_SECONDS:75}
   security:
-    jwt-secret: ${KLX_JWT_SECRET:change-me-in-prod-at-least-32-bytes-long!!!}
+    jwt-secret: ${LEARNOVA_JWT_SECRET:change-me-in-prod-at-least-32-bytes-long!!!}
     jwt-ttl-minutes: 480
   reference:
     date: 2026-12-10
@@ -56,7 +56,7 @@ spring:
     activate:
       on-profile: h2
   datasource:
-    url: jdbc:h2:mem:klx;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    url: jdbc:h2:mem:learnova;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
     driver-class-name: org.h2.Driver
     username: sa
     password: ""

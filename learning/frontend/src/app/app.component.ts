@@ -9,7 +9,7 @@ import { TrainingRequestService } from './training-request.service';
 import { IntegrityCounterService } from './integrity-counter.service';
 
 @Component({
-  selector: 'klx-app',
+  selector: 'learnova-app',
   standalone: true,
   imports: [CommonModule, RouterOutlet, RouterLink, RouterLinkActive, AiPanelComponent],
   template: `
@@ -22,7 +22,7 @@ import { IntegrityCounterService } from './integrity-counter.service';
         <div class="brand">
           <div class="logo">K</div>
           <div>
-            <b>KLX Hub</b>
+            <b>Learnova Hub</b>
             <div class="sub">Learning</div>
           </div>
         </div>
@@ -91,7 +91,7 @@ import { IntegrityCounterService } from './integrity-counter.service';
       <div class="main">
         <div class="topbar">
           <div>
-            <div class="breadcrumb">KLX Hub · {{ pageTitle() }}</div>
+            <div class="breadcrumb">Learnova Hub · {{ pageTitle() }}</div>
             <h1>{{ pageTitle() }}</h1>
           </div>
           <div class="right" style="position:relative">
@@ -120,12 +120,12 @@ import { IntegrityCounterService } from './integrity-counter.service';
     </div>
 
     <!-- Finance has no AI assistant. -->
-    <klx-ai-panel *ngIf="role() && role() !== 'Finance'"></klx-ai-panel>
+    <learnova-ai-panel *ngIf="role() && role() !== 'Finance'"></learnova-ai-panel>
   `
 })
 export class AppComponent {
-  role = signal<string | null>(localStorage.getItem('klx.role'));
-  email = signal<string | null>(localStorage.getItem('klx.email'));
+  role = signal<string | null>(localStorage.getItem('learnova.role'));
+  email = signal<string | null>(localStorage.getItem('learnova.email'));
   pageTitle = signal<string>('My Learning');
 
   notifications = signal<AppNotification[]>([]);
@@ -142,7 +142,7 @@ export class AppComponent {
         '/kpis': 'Executive KPIs', '/catalogue': 'Catalogue',
         '/admin': 'Admin Console', '/audit': 'Audit Log', '/integrity': 'Activity Review'
       };
-      this.pageTitle.set(map[url] ?? 'KLX Hub');
+      this.pageTitle.set(map[url] ?? 'Learnova Hub');
       if (!this.role()) return;
       this.loadNotifications();
       // The Approvals page loads its own list; elsewhere this keeps the menu counter up to date.

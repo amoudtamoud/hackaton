@@ -15,7 +15,7 @@ import { AiInsightComponent } from '../ai-insight.component';
         <p *ngIf="k() as k">Active population on {{ k.referenceDate }}: {{ k.activeEmployees }} people.</p>
       </div>
     </div>
-    <div style="margin-bottom:16px"><klx-ai-insight [ask]="explain"></klx-ai-insight></div>
+    <div style="margin-bottom:16px"><learnova-ai-insight [ask]="explain"></learnova-ai-insight></div>
 
     <div *ngIf="loading()" class="card text-sm muted">Loading company data…</div>
     <div *ngIf="error()" class="card" style="color:var(--danger)">⚠ {{ error() }}</div>

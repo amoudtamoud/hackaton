@@ -16,7 +16,7 @@ interface RoleCard { role: string; email: string; name: string; subtitle: string
         <div class="brand">
           <div class="logo">K</div>
           <div>
-            <h1>KLX Learning Hub</h1>
+            <h1>Learnova Learning Hub</h1>
             <div class="sub">Training management &amp; intelligence</div>
           </div>
         </div>

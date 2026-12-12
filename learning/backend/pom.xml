@@ -7,11 +7,11 @@
     <version>3.3.5</version>
     <relativePath/>
   </parent>
-  <groupId>com.klx</groupId>
+  <groupId>com.learnova</groupId>
   <artifactId>hub</artifactId>
   <version>1.0.0-SNAPSHOT</version>
-  <name>klx-hub</name>
-  <description>KLX Learning Hub — training management &amp; intelligence</description>
+  <name>learnova-hub</name>
+  <description>Learnova Learning Hub — training management &amp; intelligence</description>
 
   <properties>
     <java.version>21</java.version>

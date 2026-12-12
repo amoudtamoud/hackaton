@@ -8,7 +8,7 @@ service and Angular. All commands are Windows PowerShell 5.1 or later.
 | Angular (the only UI) | http://localhost:4200 | `learning/frontend` |
 | Spring Boot (business API, AI gateway) | http://localhost:8080 | `learning/backend` |
 | Python AI service | http://localhost:8001, Swagger at http://localhost:8001/docs | `ai-service` |
-| PostgreSQL 16 + pgvector | localhost:5432 | Docker container `klx-db` |
+| PostgreSQL 16 + pgvector | localhost:5432 | Docker container `learnova-db` |
 
 How the parts talk to each other:
 - The browser only talks to Angular, and Angular only talks to Spring Boot (`/api`, through the
@@ -35,10 +35,10 @@ Open one PowerShell window per service. The paths below assume the repository is
 ```powershell
 cd D:\hackathon\learning
 docker compose up -d db
-docker compose ps        # klx-db must show "healthy"
+docker compose ps        # learnova-db must show "healthy"
 ```
 
-The database keeps its data in the Docker volume `klx-db`. Never run `docker compose down -v`
+The database keeps its data in the Docker volume `learnova-db`. Never run `docker compose down -v`
 unless you mean to delete it.
 
 ## 2. Spring Boot
@@ -133,8 +133,8 @@ The login page is a role picker. Each session has exactly one role.
 
 | Variable | Read by | Default | Meaning |
 | --- | --- | --- | --- |
-| `DB_URL`, `DB_USER`, `DB_PASSWORD` | Spring Boot | local `klx_main` | Database |
-| `KLX_INPUT`, `KLX_OUTPUT` | Spring Boot | `../data/input`, `../data/output` | Dataset and output folders |
+| `DB_URL`, `DB_USER`, `DB_PASSWORD` | Spring Boot | local `learnova_main` | Database |
+| `LEARNOVA_INPUT`, `LEARNOVA_OUTPUT` | Spring Boot | `../data/input`, `../data/output` | Dataset and output folders |
 | `AI_ENGINE` | Spring Boot | `python` | `python`: ask the AI service; `fallback`: deterministic answers only |
 | `AI_SERVICE_URL` | Spring Boot | `http://localhost:8001` | Address of the AI service |
 | `AI_TIMEOUT_SECONDS` | Spring Boot | `75` | Longest wait for one AI answer |

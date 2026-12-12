@@ -27,7 +27,7 @@ import { AiInsightComponent } from '../ai-insight.component';
         <input type="date" [(ngModel)]="to" (change)="load()" style="width:140px"/>
       </div>
     </div>
-    <div style="margin-bottom:16px" *ngIf="role !== 'Finance'"><klx-ai-insight [ask]="explain"></klx-ai-insight></div>
+    <div style="margin-bottom:16px" *ngIf="role !== 'Finance'"><learnova-ai-insight [ask]="explain"></learnova-ai-insight></div>
 
     <div *ngIf="loading()" class="card text-sm muted">Loading indicators…</div>
     <div *ngIf="error()" class="card" style="color:var(--danger)">⚠ {{ error() }}</div>
@@ -83,7 +83,7 @@ import { AiInsightComponent } from '../ai-insight.component';
   `
 })
 export class ExecutiveKpisComponent implements OnInit {
-  role = localStorage.getItem('klx.role');
+  role = localStorage.getItem('learnova.role');
   loading = signal(true);
   error = signal('');
   k = signal<KpiResponse | null>(null);
