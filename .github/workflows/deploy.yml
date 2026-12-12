@@ -1,0 +1,24 @@
+name: Deploy
+
+# Runs ON the server through a self-hosted runner (label: ailearning).
+# Only starts after CI succeeded on main, or manually from the Actions tab.
+on:
+  workflow_run:
+    workflows: [CI]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: [self-hosted, ailearning]
+    steps:
+      - name: Deploy
+        run: bash "$APP_DIR/scripts/deploy.sh"
+        env:
+          APP_DIR: /home/azureuser/ailearning

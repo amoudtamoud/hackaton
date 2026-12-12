@@ -4,11 +4,11 @@ on:
   push:
     branches: [main]
     paths:
-      - 'backend/**'
-      - 'frontend/**'
+      - 'learning/backend/**'
+      - 'learning/frontend/**'
       - '.github/workflows/release.yml'
-      - 'backend/Dockerfile'
-      - 'frontend/Dockerfile'
+      - 'learning/backend/Dockerfile'
+      - 'learning/frontend/Dockerfile'
 
 permissions:
   contents: read
@@ -27,11 +27,11 @@ jobs:
       matrix:
         include:
           - image: backend
-            context: backend
-            dockerfile: backend/Dockerfile
+            context: learning/backend
+            dockerfile: learning/backend/Dockerfile
           - image: frontend
-            context: frontend
-            dockerfile: frontend/Dockerfile
+            context: learning/frontend
+            dockerfile: learning/frontend/Dockerfile
     steps:
       - uses: actions/checkout@v4
 

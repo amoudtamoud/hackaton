@@ -1,7 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: maven
-    directory: /backend
+    directory: /learning/backend
     schedule:
       interval: weekly
     groups:
@@ -11,7 +11,7 @@ updates:
     labels: [dependencies, backend]
 
   - package-ecosystem: npm
-    directory: /frontend
+    directory: /learning/frontend
     schedule:
       interval: weekly
     groups:
@@ -27,13 +27,13 @@ updates:
     labels: [dependencies, ci]
 
   - package-ecosystem: docker
-    directory: /backend
+    directory: /learning/backend
     schedule:
       interval: weekly
     labels: [dependencies, docker]
 
   - package-ecosystem: docker
-    directory: /frontend
+    directory: /learning/frontend
     schedule:
       interval: weekly
     labels: [dependencies, docker]
