@@ -42,6 +42,6 @@ class ValuesTest {
         .dataSource("jdbc:h2:mem:migrations;MODE=PostgreSQL;DB_CLOSE_DELAY=-1", "sa", "")
         .locations("classpath:db/migration-h2")
         .load();
-    assertThat(flyway.migrate().migrationsExecuted).isEqualTo(3);
+    assertThat(flyway.migrate().migrationsExecuted).isEqualTo(4);
   }
 }

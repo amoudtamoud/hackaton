@@ -13,13 +13,15 @@ import org.springframework.web.client.RestClient;
 import org.springframework.web.client.RestClientResponseException;
 
 /**
- * Calls the AI service's chat endpoint with the user's own session token, which the AI service
- * forwards to this backend's agent API. Only {@code /api/ai/chat} of the AI service is called,
- * and the AI service never calls this backend's AI endpoints, so requests cannot loop.
+ * Calls the AI service with the user's own session token, which the AI service forwards to this
+ * backend's agent API. Only {@code /api/ai/chat} and {@code /api/ai/integrity/triage} of the AI
+ * service are called, and the AI service never calls this backend's AI endpoints, so requests
+ * cannot loop.
  */
 @Component
 public class PythonAiClient {
   public static final String CHAT_PATH = "/api/ai/chat";
+  public static final String TRIAGE_PATH = "/api/ai/integrity/triage";
 
   private final RestClient http;
   private final ObjectMapper json = new ObjectMapper();
@@ -61,16 +63,34 @@ public class PythonAiClient {
   }
 
   public JsonNode chat(String question, String bearerToken, String correlationId) {
+    JsonNode answer = post(CHAT_PATH, Map.of("question", question), bearerToken, correlationId);
+    if (!answer.hasNonNull("answer") || !answer.hasNonNull("overall_status")) {
+      throw new AiServiceException(Failure.INVALID_RESPONSE, 200);
+    }
+    return answer;
+  }
+
+  /** Triage of one person's integrity flags, which this backend has already authorized. */
+  public JsonNode triage(Map<String, Object> caseFile, String bearerToken, String correlationId) {
+    JsonNode answer = post(TRIAGE_PATH, caseFile, bearerToken, correlationId);
+    if (!answer.hasNonNull("summary") || !answer.hasNonNull("risk_level")
+        || !answer.path("benign_explanations").isArray() || !answer.path("reviewer_questions").isArray()) {
+      throw new AiServiceException(Failure.INVALID_RESPONSE, 200);
+    }
+    return answer;
+  }
+
+  private JsonNode post(String path, Object body, String bearerToken, String correlationId) {
     try {
-      String body = http.post().uri(CHAT_PATH)
+      String text = http.post().uri(path)
           .contentType(MediaType.APPLICATION_JSON)
           .header("Authorization", bearerToken)
           .header("X-Correlation-Id", correlationId)
-          .body(Map.of("question", question))
+          .body(body)
           .retrieve()
           .body(String.class);
-      JsonNode answer = body == null ? null : json.readTree(body);
-      if (answer == null || !answer.hasNonNull("answer") || !answer.hasNonNull("overall_status")) {
+      JsonNode answer = text == null ? null : json.readTree(text);
+      if (answer == null || !answer.isObject()) {
         throw new AiServiceException(Failure.INVALID_RESPONSE, 200);
       }
       return answer;
