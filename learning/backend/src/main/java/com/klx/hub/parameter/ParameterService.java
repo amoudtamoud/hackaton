@@ -58,6 +58,11 @@ public class ParameterService {
   }
 
   public void set(String key, String value, String actor) {
+    set(key, value, actor, "Training");
+  }
+
+  /** As {@link #set(String, String, String)}, recording the role that made the change. */
+  public void set(String key, String value, String actor, String role) {
     if (pinned.get() != null) pinned.get().remove(key);
     String before = get(key).orElse(null);
     if (before == null) {
@@ -67,7 +72,8 @@ public class ParameterService {
       jdbc.update("UPDATE parameter SET value_=?, updated_at=CURRENT_TIMESTAMP, updated_by=? WHERE key_=?",
           value, actor, key);
     }
-    events.publish("parameter.changed", "parameter", key, Map.of("value", before), Map.of("value", value), actor, "Training");
+    events.publish("parameter.changed", "parameter", key,
+        before == null ? null : Map.of("value", before), Map.of("value", value), actor, role);
   }
 
   public Map<String,String> all() {

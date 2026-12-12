@@ -61,7 +61,7 @@ public class TrainingRequestService {
   /** What Finance sees of a decided request: no justification, comment or learning data. */
   public record DecidedView(String requestId, String employeeName, String trainingName,
                             String outcome, String status, String decidedBy, String decidedByRole,
-                            Instant decidedAt) {}
+                            Instant decidedAt, java.math.BigDecimal costEur) {}
 
   private record Row(String id, Long personId, String employee, String training, Instant created,
                      String justification, List<ApprovalService.Step> steps,
@@ -159,12 +159,15 @@ public class TrainingRequestService {
   public List<DecidedView> decided() {
     scope.requireRole(Role.Finance);
     List<DecidedView> out = new ArrayList<>();
+    Map<String, java.math.BigDecimal> costs = new HashMap<>();
+    jdbc.query("SELECT request_id, cost_eur FROM training_request",
+        (RowCallbackHandler) rs -> costs.put(rs.getString(1), rs.getBigDecimal(2)));
     for (Row r : rows(r -> !ApprovalService.STEPS.contains(r.stage()))) {
       boolean accepted = "Approved".equals(r.stage());
       DecisionView last = r.decisions().stream().filter(d -> !d.approved()).findFirst()
           .orElse(r.decisions().get(r.decisions().size() - 1));
       out.add(new DecidedView(r.id(), r.employee(), r.training(), accepted ? "Accepted" : "Rejected",
-          ApprovalService.status(r.steps()), last.by(), last.role(), last.decidedAt()));
+          ApprovalService.status(r.steps()), last.by(), last.role(), last.decidedAt(), costs.get(r.id())));
     }
     out.sort(Comparator.comparing(DecidedView::decidedAt).reversed());
     return out;

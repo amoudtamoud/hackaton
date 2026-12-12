@@ -156,7 +156,7 @@ public class IntegrityService {
     if (rows.isEmpty()) return null;
     Map<String, Object> r = rows.get(0);
     Map<String, Object> out = new LinkedHashMap<>();
-    out.put("scannedAt", String.valueOf(r.get("scanned_at")));
+    out.put("scannedAt", iso(r.get("scanned_at")));
     out.put("scannedBy", r.get("scanned_by"));
     out.put("result", read(String.valueOf(r.get("result")), new TypeReference<Map<String, Object>>() {}));
     return out;
@@ -348,7 +348,7 @@ public class IntegrityService {
           rs.getLong(1), rs.getString(3), day == null ? null : day.toLocalDate().toString(),
           rs.getString(5), read(rs.getString(6), new TypeReference<Map<String, Object>>() {}),
           rs.getString(7), rs.getBoolean(8), rs.getString(9),
-          decidedAt == null ? null : decidedAt.toString(), rs.getString(11)));
+          iso(decidedAt), rs.getString(11)));
     }, args);
     return out;
   }
@@ -365,7 +365,7 @@ public class IntegrityService {
       out.put(pid, new Triage(rs.getString(3), rs.getString(4), rs.getString(5), rs.getString(6),
           read(rs.getString(7), new TypeReference<List<String>>() {}),
           read(rs.getString(8), new TypeReference<List<String>>() {}),
-          rs.getString(9), rs.getString(10), String.valueOf(rs.getObject(11)),
+          rs.getString(9), rs.getString(10), iso(rs.getObject(11)),
           !flagIds(list).equals(rs.getString(2))));
     });
     return out;
@@ -379,6 +379,14 @@ public class IntegrityService {
   <T> T read(String s, TypeReference<T> type) {
     try { return s == null ? null : json.readValue(s, type); }
     catch (JsonProcessingException e) { throw new IllegalStateException(e); }
+  }
+
+  /** A database timestamp as ISO-8601, which every browser parses. */
+  static String iso(Object at) {
+    if (at == null) return null;
+    if (at instanceof java.sql.Timestamp ts) return ts.toInstant().toString();
+    if (at instanceof java.time.OffsetDateTime odt) return odt.toInstant().toString();
+    return at.toString();
   }
 
   private static LocalDate toDate(Date d) {
