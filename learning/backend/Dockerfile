@@ -1,5 +1,5 @@
 # ---------- build stage ----------
-FROM eclipse-temurin:21-jdk-alpine AS build
+FROM eclipse-temurin:25-jdk-alpine AS build
 WORKDIR /src
 
 # cache deps
@@ -13,7 +13,7 @@ RUN ./mvnw -B -ntp package -DskipTests
 RUN java -Djarmode=layertools -jar target/*.jar extract --destination target/extracted
 
 # ---------- runtime stage ----------
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 
 # non-root
 RUN addgroup -S learnova && adduser -S learnova -G learnova
