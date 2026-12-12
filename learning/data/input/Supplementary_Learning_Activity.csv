@@ -1,0 +1,191 @@
+﻿ActivityID,EmployeeEmail,Provider,ProviderContentID,CourseID,ProgressPercent,CompletionDate,ActivityDate,Hours,Provenance,RequestID
+SA0001,teresa.almeida.00029@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0002,teresa.almeida.00029@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0003,teresa.almeida.00029@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0004,teresa.almeida.00029@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0005,teresa.almeida.00029@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0006,pedro.almeida.luar.00030@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0007,pedro.almeida.luar.00030@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0008,pedro.almeida.luar.00030@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0009,pedro.almeida.luar.00030@example.invalid,LinkedIn,127616373,C00046,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0010,pedro.almeida.luar.00030@example.invalid,LinkedIn,8380083,C00047,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0011,marta.almeida.00033@example.invalid,LinkedIn,127628121,C00043,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0012,marta.almeida.00033@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0013,marta.almeida.00033@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0014,marta.almeida.00033@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0015,marta.almeida.00033@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0016,goncalo.almeida.00036@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0017,goncalo.almeida.00036@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0018,goncalo.almeida.00036@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0019,goncalo.almeida.00036@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0020,goncalo.almeida.00036@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0021,antonio.almeida.00038@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0022,antonio.almeida.00038@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0023,antonio.almeida.00038@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0024,antonio.almeida.00038@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0025,antonio.almeida.00038@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0026,hugo.almeida.00046@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0027,hugo.almeida.00046@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0028,hugo.almeida.00046@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0029,hugo.almeida.00046@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0030,hugo.almeida.00046@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0031,sara.almeida.00047@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0032,sara.almeida.00047@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0033,sara.almeida.00047@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0034,sara.almeida.00047@example.invalid,LinkedIn,127616373,C00046,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0035,sara.almeida.00047@example.invalid,LinkedIn,8380083,C00047,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0036,leonor.barros.00064@example.invalid,LinkedIn,127628121,C00043,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0037,leonor.barros.00064@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0038,leonor.barros.00064@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0039,leonor.barros.00064@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0040,leonor.barros.00064@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0041,carolina.barros.00068@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0042,carolina.barros.00068@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0043,carolina.barros.00068@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0044,carolina.barros.00068@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0045,carolina.barros.00068@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0046,joao.barros.00075@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0047,joao.barros.00075@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0048,joao.barros.00075@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0049,joao.barros.00075@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0050,joao.barros.00075@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0051,diana.barros.00078@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0052,diana.barros.00078@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0053,diana.barros.00078@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0054,diana.barros.00078@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0055,diana.barros.00078@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0056,salvador.barros.00079@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0057,salvador.barros.00079@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0058,salvador.barros.00079@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0059,salvador.barros.00079@example.invalid,LinkedIn,127616373,C00046,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0060,salvador.barros.00079@example.invalid,LinkedIn,8380083,C00047,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0061,eva.barros.00080@example.invalid,LinkedIn,127628121,C00043,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0062,eva.barros.00080@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0063,eva.barros.00080@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0064,eva.barros.00080@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0065,eva.barros.00080@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0066,santiago.barros.00081@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0067,santiago.barros.00081@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0068,santiago.barros.00081@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0069,santiago.barros.00081@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0070,santiago.barros.00081@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0071,rafael.barros.00083@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0072,rafael.barros.00083@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0073,rafael.barros.00083@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0074,rafael.barros.00083@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0075,rafael.barros.00083@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0076,teresa.barros.00086@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0077,teresa.barros.00086@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0078,teresa.barros.00086@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0079,teresa.barros.00086@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0080,teresa.barros.00086@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0081,pedro.barros.00087@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0082,pedro.barros.00087@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0083,pedro.barros.00087@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0084,pedro.barros.00087@example.invalid,LinkedIn,127616373,C00046,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0085,pedro.barros.00087@example.invalid,LinkedIn,8380083,C00047,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0086,helena.barros.00094@example.invalid,LinkedIn,127628121,C00043,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0087,helena.barros.00094@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0088,helena.barros.00094@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0089,helena.barros.00094@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0090,helena.barros.00094@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0091,isabel.barros.00096@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0092,isabel.barros.00096@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0093,isabel.barros.00096@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0094,isabel.barros.00096@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0095,isabel.barros.00096@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0096,luis.barros.00099@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0097,luis.barros.00099@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0098,luis.barros.00099@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0099,luis.barros.00099@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0100,luis.barros.00099@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0101,vasco.barros.00101@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0102,vasco.barros.00101@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0103,vasco.barros.00101@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0104,vasco.barros.00101@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0105,vasco.barros.00101@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0106,daniela.barros.00114@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0107,daniela.barros.00114@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0108,daniela.barros.00114@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0109,daniela.barros.00114@example.invalid,LinkedIn,127616373,C00046,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0110,daniela.barros.00114@example.invalid,LinkedIn,8380083,C00047,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0111,ines.cardoso.00115@example.invalid,LinkedIn,127628121,C00043,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0112,ines.cardoso.00115@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0113,ines.cardoso.00115@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0114,ines.cardoso.00115@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0115,ines.cardoso.00115@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0116,mariana.cardoso.00129@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0117,mariana.cardoso.00129@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0118,mariana.cardoso.00129@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0119,mariana.cardoso.00129@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0120,mariana.cardoso.00129@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0121,guilherme.cardoso.00134@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0122,guilherme.cardoso.00134@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0123,guilherme.cardoso.00134@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0124,guilherme.cardoso.00134@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0125,guilherme.cardoso.00134@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0126,diana.cardoso.00135@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0127,diana.cardoso.00135@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0128,diana.cardoso.00135@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0129,diana.cardoso.00135@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0130,diana.cardoso.00135@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0131,marta.cardoso.luar.00147@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0132,marta.cardoso.luar.00147@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0133,marta.cardoso.luar.00147@example.invalid,LinkedIn,5926429,C00045,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0134,marta.cardoso.luar.00147@example.invalid,LinkedIn,127616373,C00046,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0135,marta.cardoso.luar.00147@example.invalid,LinkedIn,8380083,C00047,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0136,goncalo.cardoso.00150@example.invalid,LinkedIn,127628121,C00043,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0137,goncalo.cardoso.00150@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0138,goncalo.cardoso.00150@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0139,goncalo.cardoso.00150@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0140,goncalo.cardoso.00150@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0141,manuel.cardoso.00154@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0142,manuel.cardoso.00154@example.invalid,LinkedIn,774893,C00044,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0143,manuel.cardoso.00154@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0144,manuel.cardoso.00154@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0145,manuel.cardoso.00154@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0146,ricardo.cardoso.00170@example.invalid,LinkedIn,127628121,C00043,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0147,ricardo.cardoso.00170@example.invalid,LinkedIn,774893,C00044,100,2026-11-25,2026-11-25,0.5,"Synthetic complement, separate from original provider exports",
+SA0148,ricardo.cardoso.00170@example.invalid,LinkedIn,5926429,C00045,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0149,ricardo.cardoso.00170@example.invalid,LinkedIn,127616373,C00046,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+SA0150,ricardo.cardoso.00170@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-25,0,"Synthetic complement, separate from original provider exports",
+RQ001,teresa.almeida.00029@example.invalid,IFCAM,FOR-5738,C00001,50,,2026-11-26,1,Synthetic request implementation evidence,R001
+RQ002,pedro.almeida.luar.00030@example.invalid,IFCAM,FOR-3194,C00002,0,,2026-11-26,0,Synthetic request implementation evidence,R002
+RQ006,hugo.almeida.00046@example.invalid,IFCAM,FOR-8020,C00006,50,,2026-11-26,1,Synthetic request implementation evidence,R006
+RQ007,sara.almeida.00047@example.invalid,IFCAM,FOR-5574,C00007,0,,2026-11-26,0,Synthetic request implementation evidence,R007
+RQ011,diana.barros.00078@example.invalid,IFCAM,FOR-3165,C00011,50,,2026-11-26,1,Synthetic request implementation evidence,R011
+RQ012,salvador.barros.00079@example.invalid,IFCAM,FOR-3233,C00012,0,,2026-11-26,0,Synthetic request implementation evidence,R012
+RQ016,teresa.barros.00086@example.invalid,IFCAM,FOR-TDEDIA-IA,C00016,50,,2026-11-26,1,Synthetic request implementation evidence,R016
+RQ017,pedro.barros.00087@example.invalid,IFCAM,FOR-TDEDIA-IA-EN,C00017,0,,2026-11-26,0,Synthetic request implementation evidence,R017
+RQ021,vasco.barros.00101@example.invalid,IFCAM,FOR-8505,C00021,50,,2026-11-26,1,Synthetic request implementation evidence,R021
+RQ022,daniela.barros.00114@example.invalid,IFCAM,FOR-5590,C00022,0,,2026-11-26,0,Synthetic request implementation evidence,R022
+RQ026,diana.cardoso.00135@example.invalid,IFCAM,FOR-4972,C00026,50,,2026-11-26,1,Synthetic request implementation evidence,R026
+RQ027,marta.cardoso.luar.00147@example.invalid,IFCAM,FOR-3139,C00027,0,,2026-11-26,0,Synthetic request implementation evidence,R027
+RQ031,lara.dias.00174@example.invalid,IFCAM,FOR-5924,C00031,50,,2026-11-26,1,Synthetic request implementation evidence,R031
+RQ032,sofia.dias.00176@example.invalid,IFCAM,FOR-4176,C00032,0,,2026-11-26,0,Synthetic request implementation evidence,R032
+RQ036,rodrigo.dias.00187@example.invalid,IFCAM,FOR-5549,C00036,50,,2026-11-26,1,Synthetic request implementation evidence,R036
+RQ037,joao.dias.luar.00189@example.invalid,IFCAM,FOR-3199,C00037,0,,2026-11-26,0,Synthetic request implementation evidence,R037
+RQ041,adriana.dias.00222@example.invalid,IFCAM,FOR-3523,C00041,50,,2026-11-26,1,Synthetic request implementation evidence,R041
+RQ042,duarte.esteves.00232@example.invalid,IFCAM,FOR-2737,C00042,0,,2026-11-26,0,Synthetic request implementation evidence,R042
+RQ046,clara.esteves.00247@example.invalid,LinkedIn,127616373,C00046,50,,2026-11-26,1,Synthetic request implementation evidence,R046
+RQ047,salvador.esteves.00250@example.invalid,LinkedIn,8380083,C00047,0,,2026-11-26,0,Synthetic request implementation evidence,R047
+RQ051,ana.esteves.00269@example.invalid,LinkedIn,2691141,C00051,50,,2026-11-26,1,Synthetic request implementation evidence,R051
+RQ052,patricia.esteves.00271@example.invalid,LinkedIn,7129001,C00052,0,,2026-11-26,0,Synthetic request implementation evidence,R052
+RQ056,ricardo.esteves.00284@example.invalid,LinkedIn,130940911,C00056,50,,2026-11-26,1,Synthetic request implementation evidence,R056
+RQ057,daniela.esteves.00285@example.invalid,LinkedIn,6658ca63498e5484fdd3919a,C00057,0,,2026-11-26,0,Synthetic request implementation evidence,R057
+RQ061,mariana.faria.00300@example.invalid,LinkedIn,3094992,C00061,50,,2026-11-26,1,Synthetic request implementation evidence,R061
+RQ062,eva.faria.00308@example.invalid,LinkedIn,4402177,C00062,0,,2026-11-26,0,Synthetic request implementation evidence,R062
+RQ066,sofia.gomes.00347@example.invalid,LinkedIn,3806058,C00066,50,,2026-11-26,1,Synthetic request implementation evidence,R066
+RQ067,afonso.gomes.00350@example.invalid,LinkedIn,1~AAAAAATGpPo=2347090,C00067,0,,2026-11-26,0,Synthetic request implementation evidence,R067
+RQ071,eva.gomes.00365@example.invalid,LinkedIn,3095372,C00071,50,,2026-11-26,1,Synthetic request implementation evidence,R071
+RQ072,santiago.gomes.00366@example.invalid,LinkedIn,612168,C00072,0,,2026-11-26,0,Synthetic request implementation evidence,R072
+RQ076,adriana.gomes.00393@example.invalid,LinkedIn,3811069,C00076,50,,2026-11-26,1,Synthetic request implementation evidence,R076
+RQ077,bruno.gomes.00394@example.invalid,LinkedIn,130918214,C00077,0,,2026-11-26,0,Synthetic request implementation evidence,R077
+RQ081,mariana.henriques.00414@example.invalid,LinkedIn,125125066,C00081,50,,2026-11-26,1,Synthetic request implementation evidence,R081
+RQ082,luisa.henriques.00424@example.invalid,LinkedIn,4403385,C00082,0,,2026-11-26,0,Synthetic request implementation evidence,R082
+RQ086,manuel.henriques.00439@example.invalid,LinkedIn,2020259,C00086,50,,2026-11-26,1,Synthetic request implementation evidence,R086
+RQ087,luis.henriques.00441@example.invalid,LinkedIn,64226586,C00087,0,,2026-11-26,0,Synthetic request implementation evidence,R087
+RQ091,filipa.henriques.00452@example.invalid,LinkedIn,83964002,C00091,50,,2026-11-26,1,Synthetic request implementation evidence,R091
+RQ092,andre.henriques.00453@example.invalid,LinkedIn,2023441,C00092,0,,2026-11-26,0,Synthetic request implementation evidence,R092
+RQ096,leonor.iglesias.00463@example.invalid,LinkedIn,127213460,C00096,50,,2026-11-26,1,Synthetic request implementation evidence,R096
+RQ097,carolina.iglesias.00467@example.invalid,LinkedIn,126934358,C00097,0,,2026-11-26,0,Synthetic request implementation evidence,R097

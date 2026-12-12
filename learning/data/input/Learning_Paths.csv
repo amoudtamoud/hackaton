@@ -1,0 +1,6 @@
+﻿PathID,PathName,ModuleID,CourseID,Mandatory,Sequence
+LP001,Integrated Professional Development,LM01,C00043,True,1
+LP001,Integrated Professional Development,LM02,C00044,True,2
+LP001,Integrated Professional Development,LM03,C00045,True,3
+LP001,Integrated Professional Development,LM04,C00046,True,4
+LP001,Integrated Professional Development,LM05,C00047,True,5

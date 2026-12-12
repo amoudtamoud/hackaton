@@ -1,0 +1,855 @@
+{
+  "notice": "MOCK - synthetic data. Every person, course and source record is fictitious; the source files do not exist. A null business_unit means Unknown.",
+  "reference_date": "2026-12-10",
+  "employees": [
+    {
+      "employee_id": "synthetic-employee",
+      "employee_name": "Synthetic Employee 01",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "AT_RISK",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 2,
+        "record_id": "MOCK-EM-0001",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-01-1",
+          "employee_id": "synthetic-employee",
+          "employee_name": "Synthetic Employee 01",
+          "kind": "TRAINING",
+          "title": "Information Security Essentials",
+          "mandatory": true,
+          "status": "AT_RISK",
+          "duration_hours": 4,
+          "due_date": "2026-12-10",
+          "days_remaining": 0,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 2,
+            "record_id": "MOCK-TA-0001",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        },
+        {
+          "obligation_id": "obl-01-2",
+          "employee_id": "synthetic-employee",
+          "employee_name": "Synthetic Employee 01",
+          "kind": "TRAINING",
+          "title": "Workplace Safety",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 3,
+          "due_date": "2026-10-31",
+          "days_remaining": -40,
+          "completed_on": "2026-10-20",
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 3,
+            "record_id": "MOCK-TA-0002",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        },
+        {
+          "obligation_id": "obl-01-3",
+          "employee_id": "synthetic-employee",
+          "employee_name": "Synthetic Employee 01",
+          "kind": "TRAINING",
+          "title": "Data Protection Fundamentals",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 8,
+          "due_date": "2027-03-01",
+          "days_remaining": 81,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 4,
+            "record_id": "MOCK-TA-0003",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        },
+        {
+          "obligation_id": "obl-01-4",
+          "employee_id": "synthetic-employee",
+          "employee_name": "Synthetic Employee 01",
+          "kind": "TRAINING",
+          "title": "Advanced Spreadsheet Techniques",
+          "mandatory": false,
+          "status": "NOT_APPLICABLE",
+          "duration_hours": 12,
+          "due_date": null,
+          "days_remaining": null,
+          "completed_on": null,
+          "source": {
+            "file": "Supplementary_Learning_Activity.csv",
+            "row": 2,
+            "record_id": "MOCK-LA-0001",
+            "type": "LEARNING_ACTIVITY"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-002",
+      "employee_name": "Synthetic Employee 02",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "AT_RISK",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 3,
+        "record_id": "MOCK-EM-0002",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-02-1",
+          "employee_id": "synthetic-002",
+          "employee_name": "Synthetic Employee 02",
+          "kind": "CERTIFICATION",
+          "title": "Electrical Safety Certification",
+          "mandatory": true,
+          "status": "AT_RISK",
+          "duration_hours": null,
+          "renewal_pending": true,
+          "due_date": "2027-02-08",
+          "days_remaining": 60,
+          "completed_on": null,
+          "source": {
+            "file": "Certifications.csv",
+            "row": 2,
+            "record_id": "MOCK-CE-0001",
+            "type": "CERTIFICATION"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-003",
+      "employee_name": "Sam Example",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "NON_COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 4,
+        "record_id": "MOCK-EM-0003",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-03-1",
+          "employee_id": "synthetic-003",
+          "employee_name": "Sam Example",
+          "kind": "TRAINING",
+          "title": "Fraud Awareness",
+          "mandatory": true,
+          "status": "NON_COMPLIANT",
+          "duration_hours": 2,
+          "due_date": "2026-12-09",
+          "days_remaining": -1,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 5,
+            "record_id": "MOCK-TA-0004",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        },
+        {
+          "obligation_id": "obl-03-2",
+          "employee_id": "synthetic-003",
+          "employee_name": "Sam Example",
+          "kind": "TRAINING",
+          "title": "First Aid Refresher",
+          "mandatory": true,
+          "status": "AT_RISK",
+          "duration_hours": 20,
+          "due_date": "2026-12-25",
+          "days_remaining": 15,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 6,
+            "record_id": "MOCK-TA-0005",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-004",
+      "employee_name": "Zoé Exemple",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "NON_COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 5,
+        "record_id": "MOCK-EM-0004",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-04-1",
+          "employee_id": "synthetic-004",
+          "employee_name": "Zoé Exemple",
+          "kind": "TRAINING",
+          "title": "Workplace Safety",
+          "mandatory": true,
+          "status": "NON_COMPLIANT",
+          "duration_hours": 3,
+          "due_date": "2026-11-10",
+          "days_remaining": -30,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 7,
+            "record_id": "MOCK-TA-0006",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-005",
+      "employee_name": "Alex Example",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 6,
+        "record_id": "MOCK-EM-0005",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-05-1",
+          "employee_id": "synthetic-005",
+          "employee_name": "Alex Example",
+          "kind": "TRAINING",
+          "title": "Workplace Safety",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 3,
+          "due_date": "2026-10-31",
+          "days_remaining": -40,
+          "completed_on": "2026-10-15",
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 8,
+            "record_id": "MOCK-TA-0007",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-006",
+      "employee_name": "Alex Example",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 7,
+        "record_id": "MOCK-EM-0006",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-06-1",
+          "employee_id": "synthetic-006",
+          "employee_name": "Alex Example",
+          "kind": "TRAINING",
+          "title": "Environmental Awareness",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": null,
+          "missing_information": [
+            "duration_hours"
+          ],
+          "due_date": "2026-12-26",
+          "days_remaining": 16,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 9,
+            "record_id": "MOCK-TA-0008",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-007",
+      "employee_name": "Synthetic Employee 07",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 8,
+        "record_id": "MOCK-EM-0007",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-07-1",
+          "employee_id": "synthetic-007",
+          "employee_name": "Synthetic Employee 07",
+          "kind": "TRAINING",
+          "title": "Leadership Foundations",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 40,
+          "due_date": "2027-01-10",
+          "days_remaining": 31,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 10,
+            "record_id": "MOCK-TA-0009",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-008",
+      "employee_name": "Synthetic Employee 08",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 9,
+        "record_id": "MOCK-EM-0008",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-08-1",
+          "employee_id": "synthetic-008",
+          "employee_name": "Synthetic Employee 08",
+          "kind": "CERTIFICATION",
+          "title": "Forklift Operator Certification",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": null,
+          "due_date": "2027-02-09",
+          "days_remaining": 61,
+          "completed_on": null,
+          "source": {
+            "file": "Certifications.csv",
+            "row": 3,
+            "record_id": "MOCK-CE-0002",
+            "type": "CERTIFICATION"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-009",
+      "employee_name": "Synthetic Employee 09",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 10,
+        "record_id": "MOCK-EM-0009",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-09-1",
+          "employee_id": "synthetic-009",
+          "employee_name": "Synthetic Employee 09",
+          "kind": "TRAINING",
+          "title": "Data Protection Fundamentals",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 8,
+          "due_date": "2026-11-30",
+          "days_remaining": -10,
+          "completed_on": "2026-11-28",
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 11,
+            "record_id": "MOCK-TA-0010",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        },
+        {
+          "obligation_id": "obl-09-2",
+          "employee_id": "synthetic-009",
+          "employee_name": "Synthetic Employee 09",
+          "kind": "CERTIFICATION",
+          "title": "Unvalidated External Certificate",
+          "mandatory": false,
+          "status": "NOT_APPLICABLE",
+          "duration_hours": null,
+          "due_date": "2026-12-05",
+          "days_remaining": -5,
+          "completed_on": null,
+          "source": {
+            "file": "Certifications.csv",
+            "row": 4,
+            "record_id": "MOCK-CE-0003",
+            "type": "CERTIFICATION"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-010",
+      "employee_name": "Synthetic Employee 10",
+      "manager_id": "synthetic-manager",
+      "business_unit": "Synthetic Unit A",
+      "status": "NOT_APPLICABLE",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 11,
+        "record_id": "MOCK-EM-0010",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-10-1",
+          "employee_id": "synthetic-010",
+          "employee_name": "Synthetic Employee 10",
+          "kind": "TRAINING",
+          "title": "Public Speaking (voluntary)",
+          "mandatory": false,
+          "status": "NOT_APPLICABLE",
+          "duration_hours": 6,
+          "due_date": null,
+          "days_remaining": null,
+          "completed_on": null,
+          "source": {
+            "file": "Supplementary_Learning_Activity.csv",
+            "row": 3,
+            "record_id": "MOCK-LA-0002",
+            "type": "LEARNING_ACTIVITY"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-101",
+      "employee_name": "Robin Sample",
+      "manager_id": "synthetic-manager-2",
+      "business_unit": "Synthetic Unit B",
+      "status": "NON_COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 12,
+        "record_id": "MOCK-EM-0011",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-11-1",
+          "employee_id": "synthetic-101",
+          "employee_name": "Robin Sample",
+          "kind": "TRAINING",
+          "title": "Fraud Awareness",
+          "mandatory": true,
+          "status": "NON_COMPLIANT",
+          "duration_hours": 2,
+          "due_date": "2026-11-28",
+          "days_remaining": -12,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 12,
+            "record_id": "MOCK-TA-0011",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-102",
+      "employee_name": "Synthetic Employee 102",
+      "manager_id": "synthetic-manager-2",
+      "business_unit": null,
+      "status": "UNRESOLVED",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 13,
+        "record_id": "MOCK-EM-0012",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-12-1",
+          "employee_id": "synthetic-102",
+          "employee_name": "Synthetic Employee 102",
+          "kind": "TRAINING",
+          "title": "Chemical Handling",
+          "mandatory": true,
+          "status": "UNRESOLVED",
+          "duration_hours": 10,
+          "missing_information": [
+            "due_date"
+          ],
+          "due_date": null,
+          "days_remaining": null,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 13,
+            "record_id": "MOCK-TA-0012",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        },
+        {
+          "obligation_id": "obl-12-2",
+          "employee_id": "synthetic-102",
+          "employee_name": "Synthetic Employee 102",
+          "kind": "TRAINING",
+          "title": "Workplace Safety",
+          "mandatory": true,
+          "status": "AT_RISK",
+          "duration_hours": 3,
+          "due_date": "2026-12-15",
+          "days_remaining": 5,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 14,
+            "record_id": "MOCK-TA-0013",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-103",
+      "employee_name": "Alex Example",
+      "manager_id": "synthetic-manager-2",
+      "business_unit": "Synthetic Unit B",
+      "status": "AT_RISK",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 14,
+        "record_id": "MOCK-EM-0013",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-13-1",
+          "employee_id": "synthetic-103",
+          "employee_name": "Alex Example",
+          "kind": "TRAINING",
+          "title": "Project Management Foundations",
+          "mandatory": true,
+          "status": "AT_RISK",
+          "duration_hours": 21,
+          "due_date": "2027-01-09",
+          "days_remaining": 30,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 15,
+            "record_id": "MOCK-TA-0014",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-manager",
+      "employee_name": "Synthetic Manager 01",
+      "manager_id": "synthetic-director",
+      "business_unit": "Synthetic Unit A",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 15,
+        "record_id": "MOCK-EM-0014",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-14-1",
+          "employee_id": "synthetic-manager",
+          "employee_name": "Synthetic Manager 01",
+          "kind": "TRAINING",
+          "title": "Information Security Essentials",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 4,
+          "due_date": "2027-01-19",
+          "days_remaining": 40,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 16,
+            "record_id": "MOCK-TA-0015",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-training",
+      "employee_name": "Synthetic Training Officer 01",
+      "manager_id": "synthetic-director",
+      "business_unit": "Synthetic Unit B",
+      "status": "NOT_APPLICABLE",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 16,
+        "record_id": "MOCK-EM-0015",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": []
+    },
+    {
+      "employee_id": "synthetic-201",
+      "employee_name": "Synthetic Employee 201",
+      "manager_id": "synthetic-manager-3",
+      "business_unit": "Synthetic Unit C",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 17,
+        "record_id": "MOCK-EM-0016",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-16-1",
+          "employee_id": "synthetic-201",
+          "employee_name": "Synthetic Employee 201",
+          "kind": "TRAINING",
+          "title": "Workplace Safety",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 3,
+          "due_date": "2026-10-11",
+          "days_remaining": -60,
+          "completed_on": "2026-09-14",
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 17,
+            "record_id": "MOCK-TA-0016",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-202",
+      "employee_name": "Synthetic Employee 202",
+      "manager_id": "synthetic-manager-3",
+      "business_unit": "Synthetic Unit C",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 18,
+        "record_id": "MOCK-EM-0017",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-17-1",
+          "employee_id": "synthetic-202",
+          "employee_name": "Synthetic Employee 202",
+          "kind": "TRAINING",
+          "title": "Data Protection Fundamentals",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 8,
+          "due_date": "2027-01-29",
+          "days_remaining": 50,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 18,
+            "record_id": "MOCK-TA-0017",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-203",
+      "employee_name": "Synthetic Employee 203",
+      "manager_id": "synthetic-manager-3",
+      "business_unit": "Synthetic Unit C",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 19,
+        "record_id": "MOCK-EM-0018",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-18-1",
+          "employee_id": "synthetic-203",
+          "employee_name": "Synthetic Employee 203",
+          "kind": "CERTIFICATION",
+          "title": "Electrical Safety Certification",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": null,
+          "due_date": "2027-06-28",
+          "days_remaining": 200,
+          "completed_on": null,
+          "source": {
+            "file": "Certifications.csv",
+            "row": 5,
+            "record_id": "MOCK-CE-0004",
+            "type": "CERTIFICATION"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-204",
+      "employee_name": "Synthetic Employee 204",
+      "manager_id": "synthetic-manager-3",
+      "business_unit": "Synthetic Unit C",
+      "status": "NON_COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 20,
+        "record_id": "MOCK-EM-0019",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-19-1",
+          "employee_id": "synthetic-204",
+          "employee_name": "Synthetic Employee 204",
+          "kind": "CERTIFICATION",
+          "title": "Forklift Operator Certification",
+          "mandatory": true,
+          "status": "NON_COMPLIANT",
+          "duration_hours": null,
+          "due_date": "2026-11-20",
+          "days_remaining": -20,
+          "completed_on": null,
+          "source": {
+            "file": "Certifications.csv",
+            "row": 6,
+            "record_id": "MOCK-CE-0005",
+            "type": "CERTIFICATION"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-301",
+      "employee_name": "Synthetic Employee 301",
+      "manager_id": "synthetic-manager-3",
+      "business_unit": "Synthetic Unit D",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 21,
+        "record_id": "MOCK-EM-0020",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-20-1",
+          "employee_id": "synthetic-301",
+          "employee_name": "Synthetic Employee 301",
+          "kind": "TRAINING",
+          "title": "Workplace Safety",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 3,
+          "due_date": "2026-10-11",
+          "days_remaining": -60,
+          "completed_on": "2026-09-20",
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 19,
+            "record_id": "MOCK-TA-0018",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-302",
+      "employee_name": "Synthetic Employee 302",
+      "manager_id": "synthetic-manager-3",
+      "business_unit": "Synthetic Unit D",
+      "status": "COMPLIANT",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 22,
+        "record_id": "MOCK-EM-0021",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-21-1",
+          "employee_id": "synthetic-302",
+          "employee_name": "Synthetic Employee 302",
+          "kind": "TRAINING",
+          "title": "Fraud Awareness",
+          "mandatory": true,
+          "status": "COMPLIANT",
+          "duration_hours": 2,
+          "due_date": "2027-03-10",
+          "days_remaining": 90,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 20,
+            "record_id": "MOCK-TA-0019",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    },
+    {
+      "employee_id": "synthetic-303",
+      "employee_name": "Synthetic Employee 303",
+      "manager_id": "synthetic-manager-3",
+      "business_unit": "Synthetic Unit D",
+      "status": "AT_RISK",
+      "source": {
+        "file": "Employee_Movements.csv",
+        "row": 23,
+        "record_id": "MOCK-EM-0022",
+        "type": "EMPLOYEE_MOVEMENT"
+      },
+      "items": [
+        {
+          "obligation_id": "obl-22-1",
+          "employee_id": "synthetic-303",
+          "employee_name": "Synthetic Employee 303",
+          "kind": "TRAINING",
+          "title": "Data Protection Fundamentals",
+          "mandatory": true,
+          "status": "AT_RISK",
+          "duration_hours": 8,
+          "due_date": "2026-12-20",
+          "days_remaining": 10,
+          "completed_on": null,
+          "source": {
+            "file": "Training_Assignments.csv",
+            "row": 21,
+            "record_id": "MOCK-TA-0020",
+            "type": "TRAINING_ASSIGNMENT"
+          }
+        }
+      ]
+    }
+  ]
+}

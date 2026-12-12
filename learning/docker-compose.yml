@@ -1,0 +1,58 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: klx-db
+    environment:
+      POSTGRES_DB: klx_main
+      POSTGRES_USER: klx
+      POSTGRES_PASSWORD: klx
+    ports: ["5432:5432"]
+    volumes:
+      - klx-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U klx -d klx_main"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    image: eclipse-temurin:21-jdk
+    container_name: klx-backend
+    working_dir: /app
+    volumes:
+      - ./backend:/app
+      - ./data:/data
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/klx_main
+      DB_USER: klx
+      DB_PASSWORD: klx
+      KLX_INPUT: /data/input
+      KLX_OUTPUT: /data/output
+      AI_PROVIDER: ${AI_PROVIDER:-none}
+      AI_API_KEY:  ${AI_API_KEY:-}
+      # AI assistant: the Python AI service, run on the host (see docs/FULL_STACK_STARTUP.md).
+      # Unreachable or failing for availability reasons -> deterministic fallback answer.
+      AI_ENGINE: ${AI_ENGINE:-python}
+      AI_SERVICE_URL: ${AI_SERVICE_URL:-http://host.docker.internal:8001}
+      AI_TIMEOUT_SECONDS: ${AI_TIMEOUT_SECONDS:-75}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["./mvnw", "spring-boot:run"]
+    ports: ["8080:8080"]
+
+  frontend:
+    image: node:20-alpine
+    container_name: klx-frontend
+    working_dir: /app
+    volumes: ["./frontend:/app"]
+    environment:
+      BACKEND_URL: http://backend:8080   # read by proxy.conf.js
+    command: ["sh", "-c", "npm install && npm run start -- --host 0.0.0.0 --port 4200"]
+    depends_on: [backend]
+    ports: ["4200:4200"]
+
+volumes:
+  klx-db: {}
